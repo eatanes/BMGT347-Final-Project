@@ -1,0 +1,15 @@
+# BMGT 347 Final Project -- Multi-Asset Allocation
+# Python 3.10+
+#
+# Google Colab already ships pandas, numpy, matplotlib, scipy and scikit-learn.
+# Only the first two lines below need installing there:
+#   !pip install yfinance pandas_datareader --quiet
+
+yfinance>=0.2.40
+pandas-datareader>=0.10.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+jupyter>=1.0.0
